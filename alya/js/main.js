@@ -134,21 +134,6 @@
     }
   });
 
-  /* ---------- lightbox ---------- */
-  var box = document.getElementById("lightbox");
-  var boxImg = document.getElementById("lightbox-img");
-  var boxCap = document.getElementById("lightbox-caption");
-  document.querySelectorAll(".zoom").forEach(function (b) {
-    b.addEventListener("click", function () {
-      boxImg.src = b.dataset.full;
-      boxImg.alt = b.querySelector("img").alt;
-      boxCap.textContent = b.dataset.caption;
-      if (box.showModal) box.showModal(); else box.setAttribute("open", "");
-    });
-  });
-  document.getElementById("lightbox-close").addEventListener("click", function () { box.close(); });
-  box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
-
   /* ---------- breathing ---------- */
   var circle = document.getElementById("breath-circle");
   var label = document.getElementById("breath-label");

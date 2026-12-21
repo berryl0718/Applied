@@ -198,28 +198,6 @@ main { position: relative; }
   padding: 6px 14px; border-radius: 999px; font-weight: 600; font-size: .95rem;
 }
 
-/* ---------- moods ---------- */
-.polaroids { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 3vw, 40px); align-items: start; }
-.polaroid {
-  margin: 0; background: var(--white); padding: 14px 14px 6px; border-radius: 10px;
-  box-shadow: var(--shadow); transition: transform .35s ease;
-  position: relative;
-}
-.polaroid::before {
-  content: ""; position: absolute; top: -12px; left: 50%; width: 90px; height: 26px;
-  transform: translateX(-50%) rotate(3deg); border-radius: 3px; opacity: .85;
-  background: repeating-linear-gradient(90deg, var(--yellow-soft) 0 10px, #ffe89a 10px 20px);
-}
-.polaroid:nth-child(1) { transform: rotate(-3deg); }
-.polaroid:nth-child(2) { transform: rotate(2deg) translateY(24px); }
-.polaroid:nth-child(2)::before { background: repeating-linear-gradient(90deg, var(--pink-100) 0 10px, var(--pink-200) 10px 20px); }
-.polaroid:nth-child(3) { transform: rotate(-1.5deg); }
-.polaroid:nth-child(3)::before { background: repeating-linear-gradient(90deg, var(--blue-soft) 0 10px, #cfe3f6 10px 20px); }
-.polaroid:hover { transform: rotate(0) scale(1.03); z-index: 2; }
-.zoom { padding: 0; border: 0; background: none; cursor: zoom-in; display: block; width: 100%; }
-.zoom img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 4px; }
-.polaroid figcaption { text-align: center; font-size: 1.35rem; padding: 8px 0 4px; color: var(--ink); }
-
 /* ---------- shop ---------- */
 .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 36px; }
 .filter {
@@ -356,19 +334,7 @@ main { position: relative; }
 .socials a:hover { text-decoration: underline; }
 .copy { font-size: .85rem; color: var(--ink-soft); margin: 0; }
 
-/* ---------- lightbox & toast ---------- */
-.lightbox {
-  border: 0; border-radius: 24px; padding: 16px 16px 6px; max-width: min(92vw, 560px);
-  background: var(--white); box-shadow: var(--shadow); text-align: center; color: var(--ink);
-}
-.lightbox::backdrop { background: rgba(255, 213, 226, .7); backdrop-filter: blur(4px); }
-.lightbox img { border-radius: 14px; max-height: 76vh; margin: 0 auto; }
-.lightbox p { font-size: 1.4rem; margin: 8px 0; }
-.lightbox-close {
-  position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%;
-  border: 0; background: var(--white); color: var(--rose); font-size: 1.6rem; cursor: pointer;
-  box-shadow: var(--shadow-sm);
-}
+/* ---------- toast ---------- */
 .toast {
   position: fixed; left: 50%; bottom: 26px; z-index: 50;
   transform: translate(-50%, 140%); opacity: 0;
@@ -394,8 +360,6 @@ main { position: relative; }
   .hero-art { order: -1; max-width: 380px; margin: 0 auto; }
   .meet-card, .rest-card { grid-template-columns: 1fr; }
   .meet-photo { max-width: 300px; margin: 0 auto; }
-  .polaroids { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; }
-  .polaroid:nth-child(2) { transform: rotate(2deg); }
   .steps { grid-template-columns: 1fr; }
 }
 

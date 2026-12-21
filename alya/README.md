@@ -7,9 +7,8 @@ It's a plain website (HTML, CSS and a little JavaScript), so there is nothing to
 
 ## What's on the page
 
-- **Hero**: "Hi, I'm Alya" with the reading-nook drawing
+- **Hero**: "Little Moments, Big Comfort." with the reading-nook drawing
 - **Meet Alya**: who she is and what she loves
-- **Alya's moods**: your three drawings as polaroids (tap one to see it bigger)
 - **Shop**: product cards with filters (Stickers, Tote bags, T-shirts, Plushies) and a "Buy on Shopee" button on each
 - **How to order**: three simple steps
 - **Rest corner**: a "breathe with Alya" circle and a button that shows random comforting notes

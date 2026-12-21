@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alya · Little Moments, Big Comfort</title>
-  <meta name="claude:search" content="A soft white and light pink shop website for Alya, a cute hand-drawn character. Visitors meet Alya, browse her moods gallery, filter stickers, tote bags and t-shirts, and follow a breathing exercise. A healing, kawaii-style merch storefront.">
+  <meta name="claude:search" content="A soft white and light pink shop website for Alya, a cute hand-drawn character. Visitors meet Alya, filter stickers, tote bags and t-shirts, and follow a breathing exercise. A healing, kawaii-style merch storefront.">
   <meta name="description" content="Little Moments, Big Comfort. Meet Alya, an adorable little girl inspired by everyday life and the charm of Malaysian culture. Stickers, tote bags and t-shirts, available on Shopee.">
   <meta name="theme-color" content="#ffe4ec">
   <meta property="og:title" content="Alya · Little Moments, Big Comfort">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700&family=Patrick+Hand&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +31,6 @@
     </button>
     <nav id="nav-links" class="nav-links" aria-label="Main">
       <a href="#meet">Meet Alya</a>
-      <a href="#moods">Moods</a>
       <a href="#shop">Shop</a>
       <a href="#rest">Rest corner</a>
       <a class="btn btn-small js-shopee" href="#shop">Shopee shop ♡</a>
@@ -98,38 +97,6 @@
             <li>🐢 her own pace</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- MOODS / GALLERY -->
-    <section class="section moods" id="moods">
-      <div class="section-head">
-        <p class="eyebrow">alya's moods</p>
-        <h2>Every day is a different kind of soft</h2>
-        <p class="sub">Tap a picture to see it bigger.</p>
-      </div>
-      <div class="polaroids">
-        <figure class="polaroid">
-          <button class="zoom" data-full="images/alya-calm-day.webp" data-caption="Calm blue day">
-            <img src="images/crop-calm.webp" width="600" height="844" loading="lazy"
-                 alt="Alya in white with a navy polka-dot bow, holding a blue tumbler, among little blue flowers">
-          </button>
-          <figcaption class="hand">calm blue day 💙</figcaption>
-        </figure>
-        <figure class="polaroid">
-          <button class="zoom" data-full="images/alya-shopping-day.webp" data-caption="Little treat day">
-            <img src="images/crop-shopping.webp" width="600" height="871" loading="lazy"
-                 alt="Alya in a black dress with sunglasses on her head, carrying pink shopping bags, surrounded by gems and stars">
-          </button>
-          <figcaption class="hand">little treat day 🛍️</figcaption>
-        </figure>
-        <figure class="polaroid">
-          <button class="zoom" data-full="images/alya-reading-nook.webp" data-caption="Cozy reading nook">
-            <img src="images/crop-reading.webp" width="500" height="922" loading="lazy"
-                 alt="Alya in a red tudung reading a pink book on a pink chair">
-          </button>
-          <figcaption class="hand">cozy reading nook 📖</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -217,13 +184,6 @@
     </nav>
     <p class="copy">© <span id="year">2026</span> Alya. All illustrations are original artwork. Please don't reuse without permission.</p>
   </footer>
-
-  <!-- picture viewer -->
-  <dialog class="lightbox" id="lightbox" aria-label="Picture viewer">
-    <button class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
-    <img id="lightbox-img" src="" alt="">
-    <p class="hand" id="lightbox-caption"></p>
-  </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
