@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alya · Little Moments, Big Comfort</title>
+  <meta name="claude:search" content="A calm, minimal shop website in white and dusty pink for Alya, a hand-drawn character. Visitors read Alya's story, filter stickers, tote bags and t-shirts that link to Shopee, and follow a short breathing exercise. A Korean-style lifestyle and stationery storefront.">
+  <meta name="description" content="Little Moments, Big Comfort. Meet Alya, a hand-drawn character inspired by everyday life and the charm of Malaysian culture. Stickers, tote bags and t-shirts, available on Shopee.">
+  <meta name="theme-color" content="#fbf9f8">
+  <meta property="og:title" content="Alya · Little Moments, Big Comfort">
+  <meta property="og:description" content="Stickers, tote bags and t-shirts for slow, gentle days.">
+  <meta property="og:image" content="images/alya-reading-nook.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <p class="topbar">Our Shopee shop is opening soon. Follow along for the first drop.</p>
+
+  <header class="nav" id="top">
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#pause">A pause</a>
+      <a class="js-shopee nav-shopee" href="#shop">Shopee</a>
+    </nav>
+    <a class="logo" href="#top" aria-label="Alya home">alya</a>
+    <a class="js-shopee nav-cta" href="#shop">Shopee</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="label">Hello, I'm Alya</p>
+        <h1>Little moments,<br>big comfort.</h1>
+        <p class="lead">Alya the gentle girl</p>
+        <div class="hero-actions">
+          <a class="btn" href="#shop">Shop the collection</a>
+          <a class="btn btn-line" href="#about">Her story</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="blob" aria-hidden="true"></div>
+        <img src="images/hero-reading.webp" width="800" height="800"
+             alt="Alya in a dark red tudung and round glasses, reading a pink polka-dot book on a pink chair, with a sleepy calico kitty on a rug and paper stars hanging above">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <figure class="about-photo">
+        <div class="arch arch-blue">
+          <img src="images/crop-calm.webp" width="600" height="844" loading="lazy"
+               alt="Alya in a white tudung with a navy polka-dot bow and scarf, holding a light blue tumbler">
+        </div>
+      </figure>
+      <div class="about-text">
+        <p class="label">About Alya</p>
+        <p class="about-lead">She brings a sense of comfort, warmth and calm to a busy world.</p>
+        <blockquote class="pull">
+          Happiness doesn't always come from extraordinary things. Sometimes, it is found
+          in the smallest moments that make our hearts feel at home.
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="section shop" id="shop">
+      <div class="shop-head">
+        <div>
+          <p class="label">The collection</p>
+          <h2>Shop</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="sticker" aria-pressed="false">Stickers</button>
+          <button class="filter" data-filter="tote" aria-pressed="false">Tote bags</button>
+          <button class="filter" data-filter="tshirt" aria-pressed="false">T-shirts</button>
+          <button class="filter" data-filter="plush" aria-pressed="false">Plushies</button>
+        </div>
+      </div>
+
+      <div class="products" id="products" aria-live="polite">
+        <!-- filled in by js/main.js from js/products.js -->
+      </div>
+      <p class="shop-note">All orders are placed through our Shopee shop.</p>
+    </section>
+
+    <!-- HOW TO ORDER -->
+    <section class="section how">
+      <p class="label">How to order</p>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Choose your piece</h3>
+          <p>Browse the collection and find the Alya that suits your day.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Order on Shopee</h3>
+          <p>Each product links straight to our Shopee shop for a safe checkout.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Unwrap slowly</h3>
+          <p>Every order is packed by hand, with care.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- A PAUSE -->
+    <section class="pause" id="pause">
+      <div class="pause-inner">
+        <div class="breathe">
+          <p class="label">A pause</p>
+          <h2>Breathe with Alya.</h2>
+          <p class="sub">Four slow breaths. Follow the circle.</p>
+          <div class="breath-wrap">
+            <div class="breath-circle" id="breath-circle">
+              <img src="images/crop-kitty.webp" width="400" height="400" alt="" loading="lazy">
+            </div>
+          </div>
+          <p class="breath-label" id="breath-label" aria-live="polite">Press start when you're ready.</p>
+          <button class="btn" id="breath-btn">Start breathing</button>
+        </div>
+        <div class="note-box">
+          <p class="label">A note for you</p>
+          <blockquote class="soft-note" id="soft-note">You're doing better than you think.</blockquote>
+          <button class="btn btn-line" id="note-btn">Another note</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <p class="logo">alya</p>
+        <p class="footer-tag">Little moments, big comfort.</p>
+      </div>
+      <nav class="socials" aria-label="Social media">
+        <a class="js-shopee" href="#shop">Shopee</a>
+        <a class="js-social" data-social="instagram" href="#">Instagram</a>
+        <a class="js-social" data-social="tiktok" href="#">TikTok</a>
+      </nav>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Alya. All illustrations are original artwork. Please don't reuse without permission.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
