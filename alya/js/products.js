@@ -9,12 +9,12 @@
  * products:  one entry per item.
  *   type   : "sticker" | "tote" | "tshirt" | "plush"  (decides the mockup shape)
  *   image  : a picture in the images/ folder
- *   price  : shown as written, e.g. "RM 5.90"
+ *   price  : kept for your own notes; prices are NOT shown on the website
  *   link   : this product's own Shopee link (optional; falls back to shopeeUrl)
  *   status : "available" | "soon"
  *   badge  : small label like "new" or "bestseller" (optional)
  *
- * The prices below are SAMPLES. Change them to your real prices.
+ * The prices below are SAMPLES (not shown on the site).
  */
 window.ALYA_SHOP = {
   shopeeUrl: "",

@@ -74,7 +74,6 @@
     body.appendChild(el("p", "product-desc", p.description));
 
     var foot = el("div", "product-foot");
-    if (p.price) foot.appendChild(el("span", "price", p.price));
     if (p.status === "soon") {
       var notify = el("button", "buy", "Notify me →");
       notify.addEventListener("click", function () {

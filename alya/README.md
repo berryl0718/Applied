@@ -19,7 +19,7 @@ Everything you'll change often is in **`js/products.js`**:
 
 - `shopeeUrl`: paste your Shopee shop link once it's open. Until then, the buttons say *"opening soon"*.
 - `socials`: your Instagram and TikTok links. A link left empty is hidden.
-- `products`: the name, price, description and picture of each product. The prices there now are **samples**.
+- `products`: the name, description and picture of each product. Prices are kept there for your notes but are not shown on the site.
   - `type` decides the mockup shape: `sticker`, `tote`, `tshirt` or `plush`.
   - `status: "soon"` shows a "coming soon" ribbon instead of a buy button.
   - `link` is optional: a Shopee link to that exact product.
