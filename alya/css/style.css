@@ -403,3 +403,10 @@ main { position: relative; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* pull quote in Meet Alya */
+.pull {
+  margin: 20px 0; padding: 14px 20px; font-size: 1.35rem; line-height: 1.4; color: var(--rose-dark);
+  background: var(--pink-50); border-left: 5px solid var(--pink-300); border-radius: 0 18px 18px 0;
+}
+.hero .name { white-space: nowrap; }
