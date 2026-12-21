@@ -31,7 +31,7 @@
     } else {
       a.addEventListener("click", function (e) {
         e.preventDefault();
-        toast("Our Shopee shop is opening soon 💗");
+        toast("Our Shopee shop is opening soon.");
       });
     }
   }
@@ -65,7 +65,7 @@
     var visual = el("div", "product-visual");
     visual.appendChild(mockup(p));
     if (p.badge) visual.appendChild(el("span", "badge", p.badge));
-    if (p.status === "soon") visual.appendChild(el("span", "ribbon", "coming soon"));
+    if (p.status === "soon") visual.appendChild(el("span", "badge badge-soon", "Coming soon"));
     c.appendChild(visual);
 
     var body = el("div", "product-body");
@@ -76,13 +76,13 @@
     var foot = el("div", "product-foot");
     if (p.price) foot.appendChild(el("span", "price", p.price));
     if (p.status === "soon") {
-      var notify = el("button", "btn btn-small btn-ghost", "Notify me");
+      var notify = el("button", "buy", "Notify me →");
       notify.addEventListener("click", function () {
-        toast("Follow us on Shopee to hear first when " + p.name + " arrives ✨");
+        toast("Follow us on Shopee to hear first when the " + p.name + " arrives.");
       });
       foot.appendChild(notify);
     } else {
-      var buy = el("a", "btn btn-small", "Buy on Shopee");
+      var buy = el("a", "buy", "Buy on Shopee →");
       buy.setAttribute("aria-label", "Buy " + p.name + " on Shopee");
       wireShopee(buy, p.link || SHOP.shopeeUrl);
       foot.appendChild(buy);
@@ -145,7 +145,7 @@
   ];
   var breathTimer = null, phase = 0, rounds = 0;
   function step() {
-    if (phase === 0 && rounds === 4) { stopBreath("All done. Well done, you 💗"); return; }
+    if (phase === 0 && rounds === 4) { stopBreath("All done. Well done."); return; }
     var p = phases[phase];
     label.textContent = p.text;
     circle.className = "breath-circle " + p.cls;
@@ -171,16 +171,16 @@
 
   /* ---------- soft notes ---------- */
   var notes = [
-    "You're doing better than you think. 💗",
-    "Rest is productive too. 🌙",
-    "Drink some water, you deserve it. 🧋",
-    "Small steps still take you places. 🐾",
-    "It's okay to have a slow day. ☁️",
-    "You are allowed to take up space. 🌸",
-    "Be as gentle with yourself as you are with others. 🎀",
-    "Tomorrow is a fresh page. 📖",
-    "Your feelings are valid. ⭐",
-    "Breathe. You've got this. 🍃"
+    "You're doing better than you think.",
+    "Rest is productive too.",
+    "Drink some water, you deserve it.",
+    "Small steps still take you places.",
+    "It's okay to have a slow day.",
+    "You are allowed to take up space.",
+    "Be as gentle with yourself as you are with others.",
+    "Tomorrow is a fresh page.",
+    "Your feelings are valid.",
+    "Breathe. You've got this."
   ];
   var noteEl = document.getElementById("soft-note");
   var lastNote = 0;
@@ -193,20 +193,6 @@
     noteEl.textContent = notes[i];
     noteEl.classList.add("pop");
   });
-
-  /* ---------- floating hearts & sparkles ---------- */
-  if (!reduceMotion) {
-    var floaties = document.querySelector(".floaties");
-    var shapes = ["♡", "✿", "✦", "♡", "⋆", "❀"];
-    for (var k = 0; k < 14; k++) {
-      var s = el("span", null, shapes[k % shapes.length]);
-      s.style.left = Math.random() * 100 + "%";
-      s.style.fontSize = 12 + Math.random() * 18 + "px";
-      s.style.animationDuration = 16 + Math.random() * 18 + "s";
-      s.style.animationDelay = -Math.random() * 30 + "s";
-      floaties.appendChild(s);
-    }
-  }
 
   /* ---------- gentle reveal on scroll ---------- */
   var reveal = document.querySelectorAll(".section");
